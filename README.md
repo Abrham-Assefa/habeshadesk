@@ -1,6 +1,6 @@
-# Woochat
+# HabeshaDesk
 
-A modern, self-hosted omnichannel customer support and messaging platform built to centralize customer conversations, automate replies with AI bots, and support multi-tenant business accounts.
+HabeshaDesk is a multi-tenant omnichannel customer support and messaging platform built for businesses. It features a unified inbox for WhatsApp, Telegram, Messenger, Email, and Web Chat, AI agent bots, automation workflows, a multilingual help center, campaigns, and real-time analytics.
 
 ---
 
